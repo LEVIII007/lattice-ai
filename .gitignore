@@ -1,0 +1,6 @@
+build/
+.DS_Store
+*.swp
+.build
+config.bat
+node_modules
